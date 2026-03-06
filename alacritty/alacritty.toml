@@ -1,0 +1,18 @@
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/horizon_dark.toml"
+]
+
+[window]
+opacity = 0.7
+
+[font]
+normal = { family = "ms gothic", style = "Medium" }
+bold = { family = "ms gothic", style = "Bold" }
+italic = { family = "ms gothic", style = "Retina" }
+bold_italic = { family = "ms gothic", style = "SemiBold" }
+size = 11.7
+
+[colors.primary]
+background = "#000000" # Example: a dark gray
+
